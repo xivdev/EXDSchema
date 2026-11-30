@@ -1,4 +1,5 @@
 name: World
+displayField: Name
 fields:
   - name: InternalName
   - name: Name
