@@ -3,10 +3,11 @@ fields:
 - name: BonusPoints
   type: array
   count: 33
+  comment: The array indices map to the rows in XBMScoreBonus 
 - name: ContentFinderCondition
   type: link
   targets: [ContentFinderCondition]
 - name: TeamSize
 - name: RecommendedRank
   comment: Take this value subtract 2. It is how the exe is doing it.
-- name: SynkRank
+- name: SyncRank
