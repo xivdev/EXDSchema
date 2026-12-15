@@ -59,7 +59,9 @@ jobs:
             const { data: prs } = await github.rest.pulls.list({
               owner: context.repo.owner,
               repo: context.repo.repo,
-              state: 'open',
+              state: 'all',
+              sort: 'updated',
+              direction: 'desc',
             });
 
             const pr = prs.find(pr => pr.head.sha === head_sha);
