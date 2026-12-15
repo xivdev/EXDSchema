@@ -22,6 +22,7 @@ jobs:
         with:
           fetch-depth: 0
           submodules: recursive
+          ssh-key: ${{ secrets.DEPLOY_KEY }}
 
       - name: Get tag metadata
         id: tag-meta
@@ -61,6 +62,7 @@ jobs:
           rm apply.py
           git config --global user.name github-actions[bot]
           git config --global user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git config --global url.git@github.com:.pushInsteadOf https://github.com/
           git submodule foreach '
             git add .
             git commit -m "Creating release ${{steps.tag-meta.outputs.tag_name}}"  || :

@@ -18,6 +18,7 @@ jobs:
         with:
           ref: latest
           fetch-depth: 0
+          ssh-key: ${{ secrets.DEPLOY_KEY }}
 
       - name: Download EXDTools
         uses: robinraju/release-downloader@v1
