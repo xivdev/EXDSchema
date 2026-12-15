@@ -2,4 +2,4 @@ name: PvPBaseParamValue
 fields:
   - name: Unknown0
   - name: Unknown1
-  - name: RecastModifier
+  - name: ActionSpeedPercentModifier
