@@ -41,7 +41,7 @@ jobs:
       
       - name: Download Latest Game Data
         id: downloader
-        uses: WorkingRobot/ffxiv-downloader@v11
+        uses: WorkingRobot/ffxiv-downloader@v24
         with:
           output-path: data
           regex: '^sqpack\/ffxiv\/0a0000\..+$'
