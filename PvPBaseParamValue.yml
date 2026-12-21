@@ -3,3 +3,4 @@ fields:
   - name: Unknown0
   - name: Unknown1
   - name: ActionSpeedPercentModifier
+    comment: Percent modifier applied to the cast and recast times for all PvP actions with CooldownGroup=58
