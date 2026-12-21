@@ -57,7 +57,7 @@ fields:
   - name: ClassJobCategory
     type: link
     targets: [ClassJobCategory]
-  - name: Unknown8
+  - name: BattleClassWithJobIndex
   - name: JobIndex
   - name: PvPBaseParamValue
     type: link
