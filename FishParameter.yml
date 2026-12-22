@@ -2,9 +2,9 @@ name: FishParameter
 displayField: Item
 fields:
   - name: Text
-  - name: Unknown_70_1
-  - name: Unknown_70_2
-  - name: Unknown_70_3
+  - name: IntuitionAppear
+  - name: IntuitionFade
+  - name: IntuitionCatch
   - name: AchievementCredit
   - name: Item
     type: link
@@ -25,3 +25,4 @@ fields:
     targets: [FishingRecordType]
   - name: IsHidden
   - name: IsInLog
+
