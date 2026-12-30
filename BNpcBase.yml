@@ -1,7 +1,9 @@
 name: BNpcBase
 fields:
   - name: Scale
-  - name: Unknown11
+  - name: QuestExtendedTodoBnpc
+    type: link
+    targets: [QuestExtendedTodoBnpc]
   - name: ArrayEventHandler
     type: link
     targets: [ArrayEventHandler]
@@ -17,7 +19,7 @@ fields:
   - name: NpcEquip
     type: link
     targets: [NpcEquip]
-  - name: Special
+  - name: VoiceId
   - name: Unknown9
   - name: Battalion
     type: link
@@ -31,9 +33,14 @@ fields:
   - name: BNpcParts
     type: link
     targets: [BNpcParts]
-  - name: Unknown1
-  - name: Unknown2
-  - name: Unknown3
+  - name: BNpcBasePopVfx
+    type: link
+    targets: [BNpcBasePopVfx]
+  - name: BNpcAnnounceIcon
+    type: link
+    targets: [BNpcAnnounceIcon]
+  - name: AozNameplateIcon
+    comment: Used in Client::Game::InstanceContent::InstanceContentAozStage.GetNameplateIconForObject
   - name: Unknown10
   - name: Unknown4
   - name: IsOmnidirectional

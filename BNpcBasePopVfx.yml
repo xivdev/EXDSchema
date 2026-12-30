@@ -1,3 +1,6 @@
 name: BNpcBasePopVfx
+displayFields: VFX
 fields:
-  - name: Unknown0
+  - name: VFX
+    type: link
+    targets: [VFX]
